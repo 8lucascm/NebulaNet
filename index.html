@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nebula Net 🌌</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600&family=Roboto:wght@300;500&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Fundo de estrelas -->
+  <canvas id="stars"></canvas>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-transparent">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">🌠 Nebula Net</a>
+
+      <!-- Botão mobile -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNebula" aria-controls="navbarNebula" aria-expanded="false" aria-label="Menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Itens -->
+      <div class="collapse navbar-collapse" id="navbarNebula">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#">Início</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Galeria</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Sobre</a></li>
+
+          <!-- Dropdown -->
+          <li class="nav-item dropdown position-static">
+            <a class="nav-link dropdown-toggle" href="#" role="button"
+               data-bs-toggle="dropdown" data-bs-display="static" aria-expanded="false">
+              Explorar
+            </a>
+            <ul class="dropdown-menu galaxy-dropdown dropdown-menu-end">
+              <li><a class="dropdown-item" href="#">Constelações</a></li>
+              <li><a class="dropdown-item" href="#">Nebulosas</a></li>
+              <li><a class="dropdown-item" href="#">Galáxias</a></li>
+              <li><a class="dropdown-item" href="#">Espaço Profundo</a></li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+<!-- Carousel -->
+<div id="carouselGalaxia" class="carousel slide mt-3" data-bs-ride="carousel">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="/imgs/Cgalaxia.png" 
+           class="d-block w-100 carousel-img" alt="Nebulosa Hubble">
+    </div>
+    <div class="carousel-item">
+      <img src="/imgs/CNebula.png" 
+           class="d-block w-100 carousel-img" alt="Galáxia em espiral">
+    </div>
+    <div class="carousel-item">
+      <img src="/imgs/Cnebula2.png" 
+           class="d-block w-100 carousel-img" alt="Fundo cósmico artístico">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselGalaxia" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselGalaxia" data-bs-slide="next">
+    <span class="carousel-control-next-icon"></span>
+  </button>
+</div>
+
+  <!-- Cards -->
+  <div class="container mt-5">
+    <div class="row g-4">
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card galaxy-card text-center">
+          <img src="/imgs/const.png" class="card-img-top" alt="card1">
+          <div class="card-body">
+            <h5 class="card-title">Constelações</h5>
+            <p class="card-text">Desenhos feitos pelas estrelas que inspiraram mitos e histórias ao longo da humanidade.</p>
+            <a href="#" class="btn btn-galaxy">Explorar</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card galaxy-card text-center">
+          <img src="/imgs/neb.jpg" class="card-img-top" alt="card2">
+          <div class="card-body">
+            <h5 class="card-title">Nebulosas</h5>
+            <p class="card-text">Nuvens cósmicas de poeira e gás que brilham em cores incríveis.</p>
+            <a href="#" class="btn btn-galaxy">Explorar</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card galaxy-card text-center">
+          <img src="/imgs/Galaxia1.png" class="card-img-top" alt="card3">
+          <div class="card-body">
+            <h5 class="card-title">Galáxias</h5>
+            <p class="card-text">Imensos aglomerados cósmicos com bilhões de estrelas, planetas e mistérios.</p>
+            <a href="#" class="btn btn-galaxy">Explorar</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    🌌 Nebula Net — Explorando o Universo Digital, 2025
+  </footer>
+
+  <!--JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
